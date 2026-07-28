@@ -27,3 +27,6 @@ scripts/*.log
 .DS_Store
 __pycache__/
 *.pyc
+
+# Nested git repo (own history, not part of this repo) — issue 2026-07-28
+DS-agent-workspace/
